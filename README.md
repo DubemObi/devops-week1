@@ -89,4 +89,7 @@ sudo systemctl start nginx
 sudo systemctl status nginx
 ```
 
+### Public IP Address
+http://16.171.31.175/
+
 ##
